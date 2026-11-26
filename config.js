@@ -1,0 +1,146 @@
+/* ============================================================
+   EDIT ONLY THIS FILE. Everything on the page comes from here.
+   Leave a value as "" (or [] for lists) and that part hides itself.
+   ============================================================ */
+window.SITE = {
+  name: "Eniola",
+  surname: "Ilesanmi",
+  eyebrow: "Graphic designer & web developer · Nigeria",
+  tags: ["Logo design", "Web design", "Banners", "Branding"],
+  intro: "I design logos, banners and websites for small businesses, mostly in the US and UK. I listen first, send options, and keep refining until it looks right.",
+  photo: "assets/portrait.jpg",
+
+  whatsapp: "2348129208817",
+  email: "Ilesanmieniola690@gmail.com",
+  fiverr: "https://www.fiverr.com/tobbyyyyyy",
+  upwork: "https://www.upwork.com/freelancers/~016360f2312039ba41",
+  instagram: "https://www.instagram.com/tarmiinator",
+  tiktok: "https://www.tiktok.com/@tarminatorr",
+  handles: "Instagram @tarmiinator · TikTok @tarminatorr",
+
+  stats: [
+    { value: "50+", label: "projects delivered" },
+    { value: "30+", label: "five-star reviews" },
+    { value: "20+", label: "businesses registered" },
+    { value: "24 hrs", label: "typical reply time" }
+  ],
+
+  aboutLabel: "About",
+  aboutTitle: "Clean work, clear communication.",
+  about: [
+    "I'm Eniola, a graphic designer and web developer working from Nigeria. Most of my projects come through Fiverr and Upwork, where I've built logos, banners and websites for clients in the US, the UK and beyond.",
+    "My Computer Science background means the sites I build don't only look good, they load fast, work on a phone and are deployed properly.",
+    "You'll always know what I'm doing, how long it takes and when it's ready. If something needs changing, I change it."
+  ],
+  tools: ["Adobe Illustrator", "Photoshop", "Canva", "HTML & CSS", "React", "Django", "WordPress", "Shopify", "Cloudflare Pages"],
+  facts: [
+    ["Clients", "US & UK mostly"],
+    ["Platforms", "Fiverr · Upwork"],
+    ["Revisions", "Until you're happy"],
+    ["Reply time", "Within 24 hours"]
+  ],
+
+  featureImage: "assets/jozel-site.jpg",
+  featureCaption: "Homepage redesign for Jozel Hair",
+
+  workLabel: "Selected projects",
+  workTitle: "Brands I've worked with",
+  work: [
+    {
+      id: "iron-lace", title: "Iron & Lace", tag: "Website", cover: "assets/iron-lace.jpg", fit: "top",
+      line: "Retail store website, live on a custom domain",
+      client: "Iron & Lace", industry: "Retail / E-commerce",
+      services: "Website design, development, Cloudflare Pages deployment, domain setup",
+      link: { url: "https://ironandlace.us/", label: "Visit ironandlace.us" },
+      overview: "Iron & Lace needed a proper website before their retail store opened in February. They already owned a domain on Cloudflare and wanted simple, good-looking hosting that cost them nothing to run.",
+      did: [
+        "Designed and built the site around the client's logo and branding",
+        "Set up the structure so new pages and product photos can be added later",
+        "Deployed it on Cloudflare Pages using the client's account",
+        "Connected the custom domain and tested the live site",
+        "Talked through ongoing monthly updates and photo uploads"
+      ],
+      tools: "HTML, CSS, Cloudflare Pages, Cloudflare DNS",
+      outcome: "The site went live at ironandlace.us. The client's reaction to the live site: “That looks great !!!” They also asked about monthly updates as the store got ready to open.",
+      rating: "5.0", review: "Perfect in every way !! Better than expected and a lot quicker than I could have hoped for as well !!",
+      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "Fiverr, December 2025"
+    },
+    {
+      id: "bermuda5k", title: "Bermuda5K", tag: "Logo design", cover: "assets/bermuda5k.jpg", fit: "contain", bg: "#fff",
+      line: "Beach-inspired logo for a running event",
+      client: "Bermuda5K", industry: "Sports, fitness & events",
+      services: "Logo redesign, typography, colour refinement, print-ready files",
+      overview: "The client had an existing logo for a 5K running event on a Bermuda beach and wanted it lifted: same concept, but more colourful and professional, with a sunset beach feel. It had to work on flyers, posters, banners and T-shirts.",
+      did: [
+        "Redesigned the logo while keeping the original idea",
+        "Built the beach scene: green palms, brown trunks, blue water, pink sand, sunset colours",
+        "Reworked the Bermuda5K lettering and its placement",
+        "Went through several revisions with the client until it felt right",
+        "Delivered PDF and editable Illustrator files"
+      ],
+      tools: "Adobe Illustrator, Canva",
+      outcome: "A colourful, versatile event logo ready for posters, flyers, banners and merchandise.",
+      rating: "4.7", review: "Designer was very agreeable to the requested revisions and worked with me until we found the ideal finished design.",
+      breakdown: "Quality 5/5 · Value 5/5", reviewDate: "Fiverr, January 2026"
+    },
+    {
+      id: "jozel-hair", title: "Jozel Hair", tag: "Web & banners", cover: "assets/jozel-banner-3.jpg", fit: "center",
+      line: "Black-and-white homepage and banner refresh",
+      client: "Jozel Hair", industry: "Hair & beauty retail",
+      services: "Homepage visual redesign, banner design, call-to-action update",
+      link: { url: "https://www.jozelhair.com", label: "Visit jozelhair.com" },
+      overview: "Jozel Hair wanted the homepage sections and banners moved to a clean black-and-white look while keeping their typography and style. The main banner needed work too, and the Shop Now button had to actually link to the shop.",
+      did: [
+        "Redesigned the homepage banners in black and white",
+        "Updated selected sections so the whole page feels consistent",
+        "Kept the existing fonts and brand style",
+        "Made the Shop Now button clickable",
+        "Prepared desktop and mobile versions and sent screenshots of the result"
+      ],
+      tools: "Photoshop, website editor",
+      outcome: "A cleaner, more consistent homepage on desktop and mobile, with the main call-to-action working.",
+      rating: "5.0", review: "",
+      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "Fiverr, January 2026",
+      gallery: ["assets/jozel-banner-1.jpg", "assets/jozel-banner-2.jpg", "assets/jozel-banner-3.jpg", "assets/jozel-banner-4.jpg"]
+    },
+    {
+      id: "mc-marketing", title: "MC Marketing", tag: "Logo design", cover: "assets/mc-marketing.jpg", fit: "contain", bg: "#4b6a74",
+      line: "Cleaner logo for a pro-audio sales company",
+      client: "MC Marketing", industry: "Professional audio, sales & marketing",
+      services: "Logo redesign and enhancement, high-resolution brand files",
+      overview: "MC Marketing represents manufacturers of professional audio equipment. They wanted their existing logo upgraded without losing its simple, understated character, in neutral colours: white, grey, silver and black.",
+      did: [
+        "Reviewed the existing logo files",
+        "Made several options for the client to pick from",
+        "Refined the logo and kept their original font",
+        "Adjusted the horizontal proportions after feedback",
+        "Supplied versions with and without the shaded background in high resolution"
+      ],
+      tools: "Adobe Illustrator, Photoshop",
+      outcome: "Sharper, higher-resolution logo files in a few background treatments, so the logo works across all their business materials.",
+      rating: "", review: "", breakdown: "", reviewDate: ""
+    }
+  ],
+
+  reviewsTitle: "What clients say",
+  reviewsLabel: "Verified Fiverr reviews",
+
+  bannersTitle: "Banner designs",
+  bannersLabel: "From the Jozel Hair project",
+  banners: [
+    "assets/jozel-banner-1.jpg", "assets/jozel-banner-3.jpg", "assets/jozel-banner-4.jpg", "assets/jozel-banner-2.jpg"
+  ],
+
+  servicesTitle: "How we can work together",
+  services: [
+    { name: "Logo design", text: "New logos or a proper clean-up of an old one, with files ready for print and screen." },
+    { name: "Website design", text: "Fast, mobile-friendly sites for small businesses, set up on your own domain." },
+    { name: "Banners & graphics", text: "Homepage banners, promo graphics and social posts that match your brand." },
+    { name: "Hosting & deployment", text: "Getting your site live and connected to your domain on Cloudflare." },
+    { name: "Business registration", text: "US LLC and SAM.gov registration, handled start to finish." },
+    { name: "Site updates", text: "Monthly updates for new photos, products and page changes." }
+  ],
+
+  ctaTitle: "Got a project in mind?",
+  ctaText: "Send me a message with what you need and I'll reply with a price and timeline."
+};
