@@ -66,7 +66,7 @@
         <h4>What I did</h4><ul>${w.did.map(d=>`<li>${esc(d)}</li>`).join('')}</ul>
         <h4>Tools</h4><p>${esc(w.tools)}</p>
         <h4>Outcome</h4><p>${esc(w.outcome)}</p>
-        ${w.gallery?`<div class="gal">${w.gallery.map(g=>`<img src="${esc(g)}" alt="" loading="lazy">`).join('')}</div>`:''}
+        ${w.gallery?`${w.galleryLabel?'<h4>'+esc(w.galleryLabel)+'</h4>':''}<div class="gal">${w.gallery.map(g=>`<img src="${esc(g)}" alt="" loading="lazy">`).join('')}</div>`:''}
         ${w.rating?`<h4>Client rating</h4><div class="rate"><b>${esc(w.rating)}/5</b><span class="stars">${stars()}</span><small>${esc(w.breakdown)} · ${esc(w.reviewDate)}</small>${w.review?`<p>“${esc(w.review)}”</p>`:''}</div>`:''}
         ${w.link?`<a class="btn" href="${esc(w.link.url)}" target="_blank" rel="noopener">${esc(w.link.label)} ↗</a>`:''}
       </div>`;

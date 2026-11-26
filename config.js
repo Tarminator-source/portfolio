@@ -120,6 +120,44 @@ window.SITE = {
       outcome: "Sharper, higher-resolution logo files in a few background treatments, so the logo works across all their business materials.",
       rating: "", review: "", breakdown: "", reviewDate: ""
     }
+    ,
+    {
+      id: "emmanuel-associates", title: "Emmanuel & Associates", tag: "Logo redesign", cover: "assets/ea-after.jpg", fit: "contain", bg: "#000",
+      line: "Cleaner, modern logo for a financial services firm",
+      client: "Emmanuel & Associates", industry: "Financial & business services",
+      services: "Logo redesign and brand identity refresh",
+      link: { url: "https://emmanuelandassociates.io/", label: "Visit emmanuelandassociates.io" },
+      overview: "The firm's old logo no longer matched the professional image they wanted to show clients. They asked for something cleaner and more modern, but still close enough to the original that existing clients would recognise it.",
+      did: [
+        "Reviewed the old logo to see what was worth keeping",
+        "Tried a few creative directions before choosing one",
+        "Simplified the design and kept the recognisable parts",
+        "Checked it works on business cards and website headers",
+        "Prepared the final files for the client to use"
+      ],
+      tools: "Adobe Illustrator",
+      outcome: "A sharper, more professional logo that still feels familiar, ready for both print and digital use. Completed September 2026.",
+      rating: "", review: "", breakdown: "", reviewDate: "",
+      galleryLabel: "Before", gallery: ["assets/ea-before.jpg"]
+    },
+    {
+      id: "sussex-diving", title: "Sussex Diving Ltd", tag: "Logo design", cover: "assets/sussex-diving.jpg", fit: "contain", bg: "#fff",
+      line: "Logo with a diver built into the letter D",
+      client: "Sussex Diving Ltd", industry: "Diving services (UK)",
+      services: "Logo design and brand identity",
+      link: { url: "https://www.sussexdiver.com/", label: "Visit sussexdiver.com" },
+      overview: "Sussex Diving Ltd, a UK diving company, needed a logo that says what they do straight away and gives the business a memorable identity. The idea was to build it around their initials, SDL, with a clear diving element.",
+      did: [
+        "Built the logo around the initials SDL in bold blue lettering with a raised, textured finish",
+        "Placed a white diver swimming diagonally through the letter D",
+        "Balanced the diver and the letterform so it stays readable",
+        "Added the full company name underneath in a matching typeface",
+        "Tested the design at different sizes so it stays clear"
+      ],
+      tools: "Adobe Illustrator",
+      outcome: "A distinctive logo that ties the company's initials to its diving services, ready for business and digital use. Completed April 2025.",
+      rating: "", review: "", breakdown: "", reviewDate: ""
+    }
   ],
 
   reviewsTitle: "What clients say",
