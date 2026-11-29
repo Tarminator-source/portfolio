@@ -194,7 +194,7 @@ window.SITE = {
       ],
       tools: "Adobe Illustrator",
       outcome: "The client approved the design and was happy with the result. Delivered in two days, in every file format he asked for. Completed January 2026.",
-      rating: "5.0", review: "Isabella was a real pleasure to work with. She responded very quick and turned my project around in minutes. She also walked me through the areas that I didn't understand and made if very clear for me. I will recommend her to anyone who needs this kind of work done. I will also use here again in the future.",
+      rating: "5.0", review: "…a real pleasure to work with. … turned my project around in minutes. … I will recommend [Eniola] to anyone who needs this kind of work done.",
       breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "Fiverr, January 2026"
     },
     {
