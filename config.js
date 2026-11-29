@@ -158,6 +158,26 @@ window.SITE = {
       outcome: "A distinctive logo that ties the company's initials to its diving services, ready for business and digital use. Completed April 2025.",
       rating: "", review: "", breakdown: "", reviewDate: ""
     }
+    ,
+    {
+      id: "shellee-fisher", title: "Shellee Fisher", tag: "Capability statement", cover: "assets/shellee-fisher.jpg", fit: "top",
+      line: "One-page corporate capability statement",
+      client: "Shellee Fisher Photography & Design", industry: "Photography, corporate services & consulting",
+      services: "Capability statement design, one-page layout, content organisation",
+      link: { url: "https://shelleefisher.com", label: "Visit shelleefisher.com" },
+      overview: "Shellee had a 17-year-old capability statement and wanted it turned into a modern one-page document with her updated business information. Her clients are mostly corporate, so it had to look professional while still showing off her photography.",
+      did: [
+        "Went through her old capability statement and the updated business details",
+        "Condensed everything to fit one page without losing the important points",
+        "Designed the layout around her logo, brand colours and reference images",
+        "Arranged the overview, core capabilities, differentiators, certifications and client list",
+        "Added her photography, plus space for her QR code and contact details",
+        "Refined it over several revision rounds and delivered PDF and PNG files"
+      ],
+      tools: "Adobe Illustrator, Photoshop, Canva",
+      outcome: "A clear, well-organised one-page capability statement that puts her updated information and branding in one place. Completed January 2026.",
+      rating: "", review: "", breakdown: "", reviewDate: ""
+    }
   ],
 
   reviewsTitle: "What clients say",
