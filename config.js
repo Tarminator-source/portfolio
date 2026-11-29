@@ -178,6 +178,44 @@ window.SITE = {
       outcome: "A clear, well-organised one-page capability statement that puts her updated information and branding in one place. Completed January 2026.",
       rating: "", review: "", breakdown: "", reviewDate: ""
     }
+    ,
+    {
+      id: "pro-tip-podcast", title: "Pro Tip Podcast", tag: "Logo design", cover: "assets/protip-podcast.jpg", fit: "contain", bg: "#fff",
+      line: "Podcast logo and brand files for a new show",
+      client: "Jason Yocom · Pro Tip Podcast", industry: "Media, podcasting & entertainment",
+      services: "Podcast logo design and brand identity, banner layout advice, file preparation",
+      overview: "Jason was getting ready to launch a podcast with guests from construction, sports, business and other fields. He needed a professional logo that could sit alongside his existing construction brand, Yocom Drywall, and files for digital use, print and promotional material.",
+      did: [
+        "Developed and refined the Pro Tip Podcast logo",
+        "Looked at where the Yocom Drywall logo could sit next to the podcast branding",
+        "Advised on layout for a large 8 × 10 backdrop banner: the main logo in the upper third, the Yocom Drywall logo smaller in the upper right, so chairs and a table don't cover it",
+        "Supplied a standalone podcast logo as well as the version with the Yocom Drywall branding",
+        "Delivered transparent PNG, JPEG, PDF and editable Illustrator (AI) files"
+      ],
+      tools: "Adobe Illustrator",
+      outcome: "The client approved the design and was happy with the result. Delivered in two days, in every file format he asked for. Completed January 2026.",
+      rating: "5.0", review: "Isabella was a real pleasure to work with. She responded very quick and turned my project around in minutes. She also walked me through the areas that I didn't understand and made if very clear for me. I will recommend her to anyone who needs this kind of work done. I will also use here again in the future.",
+      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "Fiverr, January 2026"
+    },
+    {
+      id: "primal", title: "PRIMAL", tag: "Logo design", cover: "assets/primal-full.jpg", fit: "contain", bg: "#fff",
+      line: "Black single-colour logo with a standalone symbol",
+      client: "PRIMAL Industrial Solution LLC", industry: "Industrial & business services",
+      services: "Logo design for a rebrand, standalone symbol, full logo",
+      overview: "PRIMAL was rebranding and wanted a clean, recognisable logo in one colour (black). The main requirement was a symbol that could stand alone on hats and shirts, plus a full version with the company name for everything else. The client sent reference images to follow.",
+      did: [
+        "Studied the client's reference images and built the logo around that style",
+        "Designed two matching versions: a standalone symbol and a full logo with the name",
+        "Adjusted the lettering to match the font style in the client's reference after their feedback",
+        "Delivered the black single-colour design as printable PDF files"
+      ],
+      tools: "Adobe Illustrator",
+      outcome: "The client approved the final design after the typography change, and said they were keen to work together again. Finished within one day, December 2025.",
+      rating: "5.0", review: "great work cant wait for the next project!",
+      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "Fiverr",
+      galleryLabel: "Standalone symbol, first concept and the client's reference",
+      gallery: ["assets/primal-symbol.jpg", "assets/primal-concept.jpg", "assets/primal-reference.jpg"]
+    }
   ],
 
   reviewsTitle: "What clients say",
