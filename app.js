@@ -59,7 +59,7 @@
     dlg.innerHTML = `<div class="d-top" style="position:relative"><button class="close" aria-label="Close">×</button>
       <div class="eyebrow">${esc(w.tag)}</div><h2>${esc(w.title)}</h2><p>${esc(w.line)}</p></div>
       <div class="d-body">
-        <img src="${esc(w.cover)}" alt="${esc(w.title)}" style="${w.fit==='contain'?'object-fit:contain;background:'+esc(w.bg||'#fff'):''}">
+        ${w.compact?'':`<img class="${w.compact?'compact':''}" src="${esc(w.cover)}" alt="${esc(w.title)}" style="${w.fit==='contain'?'object-fit:contain;background:'+esc(w.bg||'#fff'):''}">`}
         <div class="meta"><div><span>Client</span>${esc(w.client)}</div><div><span>Industry</span>${esc(w.industry)}</div></div>
         <h4>Services</h4><p>${esc(w.services)}</p>
         <h4>The brief</h4><p>${esc(w.overview)}</p>

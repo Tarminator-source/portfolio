@@ -216,6 +216,26 @@ window.SITE = {
       galleryLabel: "Standalone symbol, first concept and the client's reference",
       gallery: ["assets/primal-symbol.jpg", "assets/primal-concept.jpg", "assets/primal-reference.jpg"]
     }
+    ,
+    {
+      id: "registrations", title: "SAM.gov & LLC Registrations", tag: "Registration", cover: "assets/registration-cover.jpg", fit: "cover", compact: true,
+      line: "Federal and state business registrations, and fixing them when they go wrong",
+      client: "Small US businesses (several clients)", industry: "Construction, wellness, consulting, non-profit and more",
+      services: "SAM.gov entity registration, Unique Entity ID (UEI) setup, registration fixes with the Federal Service Desk, state LLC formation, registered agent setup",
+      overview: "Small businesses need to be registered properly before they can bid on federal contracts or operate as an LLC, and the process is easy to get wrong. I handled these registrations for a group of US clients, from the first filing through to fixing problems that came up afterwards. Client details are kept private, so this write-up covers the work and not the businesses.",
+      did: [
+        "Registered businesses in SAM.gov, the federal contracting database, and tracked each one through its stages: in progress, submitted, ID assigned and active",
+        "Got Unique Entity IDs (UEIs) assigned and completed entity validation, including uploading the supporting documents",
+        "Raised and followed up support tickets with the Federal Service Desk, including address mismatches that were holding up registrations and an old entity record that needed access restored",
+        "Cleared duplicate UEIs by asking for the extra record to be removed, then chasing the escalation until it was done",
+        "Filed LLC formation paperwork with state Secretary of State offices, including Georgia and California",
+        "Set up registered agent service for a New Mexico business"
+      ],
+      tools: "SAM.gov, Federal Service Desk (FSD.gov), state Secretary of State portals, registered agent services",
+      outcome: "Businesses ended up with a federal UEI and a submitted SAM.gov registration, or a filed state LLC. Address and duplicate-ID problems were taken to the Federal Service Desk and followed up until they were closed. The work ran from November 2025 to April 2026.",
+      rating: "", review: "", breakdown: "", reviewDate: "",
+      galleryLabel: "A SAM.gov document submission confirmation (reference number blurred)", gallery: ["assets/sam-submission.jpg"]
+    }
   ],
 
   reviewsTitle: "What clients say",
