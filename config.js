@@ -250,12 +250,13 @@ window.SITE = {
   servicesTitle: "How we can work together",
   services: [
     { name: "Logo design", text: "New logos or a proper clean-up of an old one, with files ready for print and screen." },
-    { name: "Website design", text: "Fast, mobile-friendly sites for small businesses, set up on your own domain." },
+    { name: "Website design", text: "Fast, mobile-friendly sites for small businesses, put live on your own domain, with updates when you need them." },
     { name: "Banners & graphics", text: "Homepage banners, promo graphics and social posts that match your brand." },
-    { name: "Hosting & deployment", text: "Getting your site live and connected to your domain on Cloudflare." },
     { name: "Business registration", text: "US LLC and SAM.gov registration, handled start to finish." },
-    { name: "Site updates", text: "Monthly updates for new photos, products and page changes." }
+    { name: "Grant research & writing", text: "Finding grants that fit your business, writing the application and submitting it." },
+    { name: "Tender applications", text: "Preparing and submitting tender bids, including DPS (Dynamic Purchasing System) tenders." }
   ],
+
 
   ctaTitle: "Got a project in mind?",
   ctaText: "Send me a message with what you need and I'll reply with a price and timeline."
