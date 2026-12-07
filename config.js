@@ -8,7 +8,9 @@ window.SITE = {
   eyebrow: "Graphic designer & web developer · Nigeria",
   tags: ["Logo design", "Web design", "Banners", "Branding"],
   intro: "I design logos, banners and websites for small businesses, mostly in the US and UK. I listen first, send options, and keep refining until it looks right.",
-  photo: "assets/portrait.jpg",
+  photo: "assets/hero-cutout.png",
+  photo2: "assets/about-cutout.png",
+  photo3: "assets/mirror.jpg",
 
   whatsapp: "2348129208817",
   email: "Ilesanmieniola690@gmail.com",
