@@ -11,6 +11,12 @@ window.SITE = {
   photo: "assets/hero-cutout.png",
   photo2: "assets/about-cutout.png",
   photo3: "assets/mirror.jpg",
+  heroBg: "assets/hero-bg.jpg",
+  slides: [
+    { a: "Logos that", b: "stick", text: "Clean marks for small businesses, delivered with print and screen files." },
+    { a: "Websites that", b: "load fast", text: "Mobile-friendly sites, put live on your own domain and kept up to date." },
+    { a: "Registrations", b: "done right", text: "US LLC and SAM.gov registration, handled from first filing to active." }
+  ],
 
   whatsapp: "2348129208817",
   email: "Ilesanmieniola690@gmail.com",
