@@ -8,15 +8,7 @@ window.SITE = {
   eyebrow: "Graphic designer & web developer · Nigeria",
   tags: ["Logo design", "Web design", "Banners", "Branding"],
   intro: "I design logos, banners and websites for small businesses, mostly in the US and UK. I listen first, send options, and keep refining until it looks right.",
-  photo: "assets/hero-cutout.png",
-  photo2: "assets/about-cutout.png",
-  photo3: "assets/mirror.jpg",
-  heroBg: "assets/hero-bg.jpg",
-  slides: [
-    { a: "Logos that", b: "stick", text: "Clean marks for small businesses, delivered with print and screen files." },
-    { a: "Websites that", b: "load fast", text: "Mobile-friendly sites, put live on your own domain and kept up to date." },
-    { a: "Registrations", b: "done right", text: "US LLC and SAM.gov registration, handled from first filing to active." }
-  ],
+  photo: "assets/portrait.jpg",
 
   whatsapp: "2348129208817",
   email: "Ilesanmieniola690@gmail.com",
