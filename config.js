@@ -4,39 +4,37 @@
    ============================================================ */
 window.SITE = {
   name: "Eniola",
-  surname: "Ilesanmi",
-  eyebrow: "Graphic designer & web developer · Nigeria",
-  tags: ["Logo design", "Web design", "Banners", "Branding"],
-  intro: "I design logos, banners and websites for small businesses, mostly in the US and UK. I listen first, send options, and keep refining until it looks right.",
+  eyebrow: "Administrative Assistant & Virtual Assistant · Business Support Specialist",
+  tags: ["Online stores", "Business websites", "UI/UX design", "Website care", "Admin & VA support", "Business formation", "SAM.gov & capability statements", "Tender support", "Product consultation", "Branding"],
+  intro: "I design and build online stores and websites that help small businesses sell — and support the admin, registration and documents behind the scenes.",
   photo: "assets/portrait.jpg",
 
   whatsapp: "2348129208817",
-  email: "Ilesanmieniola690@gmail.com",
-  fiverr: "https://www.fiverr.com/tobbyyyyyy",
-  upwork: "https://www.upwork.com/freelancers/~016360f2312039ba41",
+  email: "ilesanmieniola690@gmail.com",
+  linkedin: "https://www.linkedin.com/in/eniola-ilesanmi/",
   instagram: "https://www.instagram.com/tarmiinator",
   tiktok: "https://www.tiktok.com/@tarminatorr",
   handles: "Instagram @tarmiinator · TikTok @tarminatorr",
 
   stats: [
     { value: "50+", label: "projects delivered" },
-    { value: "30+", label: "five-star reviews" },
-    { value: "20+", label: "businesses registered" },
+    { value: "30+", label: "client reviews" },
+    { value: "20+", label: "businesses supported with registration" },
     { value: "24 hrs", label: "typical reply time" }
   ],
 
   aboutLabel: "About",
-  aboutTitle: "Clean work, clear communication.",
+  aboutTitle: "Organised support. Clear communication. Professional presentation.",
   about: [
-    "I'm Eniola, a graphic designer and web developer working from Nigeria. Most of my projects come through Fiverr and Upwork, where I've built logos, banners and websites for clients in the US, the UK and beyond.",
-    "My Computer Science background means the sites I build don't only look good, they load fast, work on a phone and are deployed properly.",
-    "You'll always know what I'm doing, how long it takes and when it's ready. If something needs changing, I change it."
+    "I'm Eniola, an Administrative Assistant, Virtual Assistant and Business Support Specialist based in Nigeria, working remotely with clients mainly in the US and UK.",
+    "I support entrepreneurs and small businesses with the practical work behind getting started and staying organised: email and document support, LLC/EIN/DBA formation assistance, SAM.gov/UEI/CAGE registration support, capability statements, tender and bid preparation, and business documentation.",
+    "I also design logos, brand identities, banners, Shopify stores and WordPress/Wix websites — so the business behind the scenes and the brand customers see both look professional. My Computer Science background helps me build fast, mobile-friendly websites and handle digital tools with confidence."
   ],
-  tools: ["Adobe Illustrator", "Photoshop", "Canva", "HTML & CSS", "React", "Django", "WordPress", "Shopify", "Cloudflare Pages"],
+  tools: ["Google Workspace", "Microsoft Office", "Canva", "Adobe Illustrator", "Photoshop", "WordPress", "Shopify", "Wix", "HTML & CSS", "React", "Django", "SAM.gov", "Cloudflare Pages"],
   facts: [
     ["Clients", "US & UK mostly"],
-    ["Platforms", "Fiverr · Upwork"],
-    ["Revisions", "Until you're happy"],
+    ["Working style", "Direct with ENIOLA"],
+    ["Education", "B.Sc. Computer Science, FUOYE (2026)"],
     ["Reply time", "Within 24 hours"]
   ],
 
@@ -63,7 +61,7 @@ window.SITE = {
       tools: "HTML, CSS, Cloudflare Pages, Cloudflare DNS",
       outcome: "The site went live at ironandlace.us. The client's reaction to the live site: “That looks great !!!” They also asked about monthly updates as the store got ready to open.",
       rating: "5.0", review: "Perfect in every way !! Better than expected and a lot quicker than I could have hoped for as well !!",
-      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "Fiverr, December 2025"
+      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "December 2025"
     },
     {
       id: "bermuda5k", title: "Bermuda5K", tag: "Logo design", cover: "assets/bermuda5k.jpg", fit: "contain", bg: "#fff",
@@ -81,7 +79,7 @@ window.SITE = {
       tools: "Adobe Illustrator, Canva",
       outcome: "A colourful, versatile event logo ready for posters, flyers, banners and merchandise.",
       rating: "4.7", review: "Designer was very agreeable to the requested revisions and worked with me until we found the ideal finished design.",
-      breakdown: "Quality 5/5 · Value 5/5", reviewDate: "Fiverr, January 2026"
+      breakdown: "Quality 5/5 · Value 5/5", reviewDate: "January 2026"
     },
     {
       id: "jozel-hair", title: "Jozel Hair", tag: "Web & banners", cover: "assets/jozel-banner-3.jpg", fit: "center",
@@ -100,7 +98,7 @@ window.SITE = {
       tools: "Photoshop, website editor",
       outcome: "A cleaner, more consistent homepage on desktop and mobile, with the main call-to-action working.",
       rating: "5.0", review: "",
-      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "Fiverr, January 2026",
+      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "January 2026",
       gallery: ["assets/jozel-banner-1.jpg", "assets/jozel-banner-2.jpg", "assets/jozel-banner-3.jpg", "assets/jozel-banner-4.jpg"]
     },
     {
@@ -195,7 +193,7 @@ window.SITE = {
       tools: "Adobe Illustrator",
       outcome: "The client approved the design and was happy with the result. Delivered in two days, in every file format he asked for. Completed January 2026.",
       rating: "5.0", review: "…a real pleasure to work with. … turned my project around in minutes. … I will recommend [Eniola] to anyone who needs this kind of work done.",
-      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "Fiverr, January 2026"
+      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "January 2026"
     },
     {
       id: "primal", title: "PRIMAL", tag: "Logo design", cover: "assets/primal-full.jpg", fit: "contain", bg: "#fff",
@@ -212,7 +210,7 @@ window.SITE = {
       tools: "Adobe Illustrator",
       outcome: "The client approved the final design after the typography change, and said they were keen to work together again. Finished within one day, December 2025.",
       rating: "5.0", review: "great work cant wait for the next project!",
-      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "Fiverr",
+      breakdown: "Communication 5/5 · Quality 5/5 · Value 5/5", reviewDate: "Client review",
       galleryLabel: "Standalone symbol, first concept and the client's reference",
       gallery: ["assets/primal-symbol.jpg", "assets/primal-concept.jpg", "assets/primal-reference.jpg"]
     }
@@ -239,7 +237,7 @@ window.SITE = {
   ],
 
   reviewsTitle: "What clients say",
-  reviewsLabel: "Verified Fiverr reviews",
+  reviewsLabel: "Client reviews",
 
   bannersTitle: "Banner designs",
   bannersLabel: "From the Jozel Hair project",
@@ -249,15 +247,18 @@ window.SITE = {
 
   servicesTitle: "How we can work together",
   services: [
-    { name: "Logo design", text: "New logos or a proper clean-up of an old one, with files ready for print and screen." },
-    { name: "Website design", text: "Fast, mobile-friendly sites for small businesses, put live on your own domain, with updates when you need them." },
-    { name: "Banners & graphics", text: "Homepage banners, promo graphics and social posts that match your brand." },
-    { name: "Business registration", text: "US LLC and SAM.gov registration, handled start to finish." },
-    { name: "Grant research & writing", text: "Finding grants that fit your business, writing the application and submitting it." },
-    { name: "Tender applications", text: "Preparing and submitting tender bids, including DPS (Dynamic Purchasing System) tenders." }
+    { name: "Online Stores", text: "Shopify and ecommerce stores designed to present products clearly, build trust and make buying easy on phones, tablets and laptops." },
+    { name: "Business Websites", text: "Fast, mobile-friendly websites for small businesses and corporate services, built around clear pages, contact routes and enquiries." },
+    { name: "UI/UX Design", text: "Clean interfaces and user journeys for websites, stores and digital products — designed before development so every screen has a purpose." },
+    { name: "Website Care", text: "Monthly updates, product and price changes, content edits, backups, checks and small improvements so your site stays current." },
+    { name: "Product Consultation", text: "Practical advice on your store, website or digital product: what to fix first, what to add next and how to present your offer clearly." },
+    { name: "Admin & Virtual Assistant Support", text: "Email and inbox support, document preparation and formatting, research, records, invoices/receipts, checklists, follow-ups and project coordination." },
+    { name: "Business Formation Support", text: "Practical assistance with US LLC, EIN and DBA setup, state requirement research, registered-agent/address research and post-formation organisation." },
+    { name: "SAM.gov & Capability Statements", text: "SAM.gov entity registration support, UEI/CAGE guidance, NAICS/PSC research, renewal reminders and professional capability statements/company profiles." },
+    { name: "Tender, Bid & Grant Support", text: "Opportunity sourcing, eligibility checks, compliance checklists, tender/RFP documentation, bid-package formatting, grant research and application preparation." },
+    { name: "Logo & Brand Identity", text: "Clean logos, brand identity, letterheads, banners and marketing graphics designed to make small businesses look established and trustworthy." }
   ],
 
-
   ctaTitle: "Got a project in mind?",
-  ctaText: "Send me a message with what you need and I'll reply with a price and timeline."
+  ctaText: "Work with me directly — no marketplace middleman. Tell me what you need and I will reply with next steps, timeline and a clear quote."
 };
