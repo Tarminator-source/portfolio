@@ -5,8 +5,8 @@
 window.SITE = {
   name: "Eniola",
   eyebrow: "Administrative Assistant & Virtual Assistant · Business Support Specialist",
-  tags: ["Online stores", "Business websites", "UI/UX design", "Website care", "Admin & VA support", "Business formation", "SAM.gov & capability statements", "Tender support", "Product consultation", "Branding"],
-  intro: "I design and build online stores and websites that help small businesses sell — and support the admin, registration and documents behind the scenes.",
+  tags: ["Online stores", "Business websites", "UI/UX design", "Website care"],
+  intro: "I design and build online stores and websites that make people want to buy. I also support the admin, registration and documents behind the scenes, so your business is set up properly and presented professionally.",
   photo: "assets/portrait.jpg",
 
   whatsapp: "2348129208817",
@@ -17,10 +17,9 @@ window.SITE = {
   handles: "Instagram @tarmiinator · TikTok @tarminatorr",
 
   stats: [
-    { value: "50+", label: "projects delivered" },
-    { value: "30+", label: "client reviews" },
-    { value: "20+", label: "businesses supported with registration" },
-    { value: "24 hrs", label: "typical reply time" }
+    { value: "4+", label: "Years of experience" },
+    { value: "50+", label: "Projects delivered" },
+    { value: "30+", label: "Client reviews" }
   ],
 
   aboutLabel: "About",
@@ -41,8 +40,8 @@ window.SITE = {
   featureImage: "assets/jozel-site.jpg",
   featureCaption: "Homepage redesign for Jozel Hair",
 
-  workLabel: "Selected projects",
-  workTitle: "Brands I've worked with",
+  workLabel: "Selected work",
+  workTitle: "Work that moves businesses forward.",
   work: [
     {
       id: "iron-lace", title: "Iron & Lace", tag: "Website", cover: "assets/iron-lace.jpg", fit: "top",
@@ -236,8 +235,8 @@ window.SITE = {
     }
   ],
 
-  reviewsTitle: "What clients say",
-  reviewsLabel: "Client reviews",
+  reviewsTitle: "From real clients.",
+  reviewsLabel: "Testimonials",
 
   bannersTitle: "Banner designs",
   bannersLabel: "From the Jozel Hair project",
@@ -245,7 +244,7 @@ window.SITE = {
     "assets/jozel-banner-1.jpg", "assets/jozel-banner-3.jpg", "assets/jozel-banner-4.jpg", "assets/jozel-banner-2.jpg"
   ],
 
-  servicesTitle: "How we can work together",
+  servicesTitle: "Ways to work together",
   services: [
     { name: "Online Stores", text: "Shopify and ecommerce stores designed to present products clearly, build trust and make buying easy on phones, tablets and laptops." },
     { name: "Business Websites", text: "Fast, mobile-friendly websites for small businesses and corporate services, built around clear pages, contact routes and enquiries." },
@@ -259,6 +258,6 @@ window.SITE = {
     { name: "Logo & Brand Identity", text: "Clean logos, brand identity, letterheads, banners and marketing graphics designed to make small businesses look established and trustworthy." }
   ],
 
-  ctaTitle: "Got a project in mind?",
+  ctaTitle: "Have something ambitious in mind?",
   ctaText: "Work with me directly — no marketplace middleman. Tell me what you need and I will reply with next steps, timeline and a clear quote."
 };
